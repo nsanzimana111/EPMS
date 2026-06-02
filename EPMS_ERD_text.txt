@@ -1,0 +1,39 @@
+Employee Payroll Management System (EPMS) - Entity Relationship Diagram
+
++------------------+
+|    Department    |
++------------------+
+| PK departmentCode|
+|    departmentName|
++------------------+
+        |
+        | 1
+        | 
+        | N
++------------------+
+|     Employee     |
++------------------+
+| PK employeeNumber|
+|    firstName     |
+|    lastName      |
+|    address       |
+|    position      |
+|    telephone     |
+|    gender        |
+|    hiredDate     |
+| FK departmentCode|
++------------------+
+        |
+        | 1
+        | 
+        | N
++------------------+
+|      Salary      |
++------------------+
+| PK salaryId      |
+| FK employeeNumber|
+|    grossSalary   |
+|    totalDeduction|
+|    netSalary     |
+|    monthOfPayment|
++------------------+
